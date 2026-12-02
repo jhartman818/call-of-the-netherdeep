@@ -15,6 +15,9 @@
 - In Session 4, the party identified the **Jewel of Three Prayers**, a **Vestige of Divergence** from the **Calamity**. Its recorded properties are invisibility, light, a **+1 bonus to the wearer's AC**, and **3 charges**; charge costs and recharge details are available in the Foundry item details.
 - **New vision:** Ushu (name as recorded; identity and spelling unconfirmed) saw an amulet rise from blood. Many hands reached for it, and a handsome, curly-haired man took it and said, "they must find me, the ones from the grotto." Whether this man was Alyxian is unconfirmed.
 - **Current objective:** The party has been tasked with heading to **Bazzoxan** to speak with **Verin Thelyss**, the **taskhand**. The meeting has not been recorded.
+- **Travel progress:** The party is on the route toward Bazzoxan. In Session 5, they traveled between a river recorded as "effelon" (spelling unconfirmed) and jagged mountains, and Vaeroth found a camp sheltered from the heat. In Session 6, they continued traveling after the demon fight and camped beside the road.
+- **Demon encounter resolved:** The fight begun in Session 5 ended in victory in Session 6, with an Aurora Watch soldier landing the final blow. The party received **200 gp**, and a Watch soldier promised a favorable report to their leader, the taskhand of Bazzoxan.
+- **Latest stopping point:** The roadside camp after the nighttime incidents. No further incident was recorded for the rest of the night; arrival in Bazzoxan has not been recorded.
 - Session 4 mentions a possible race against Ayo's crew, but no agreement or details were confirmed.
 
 ### Side Quest Notes
@@ -30,7 +33,19 @@
 - **Open thread:** Vaeroth had a vision involving Bert's army, then awoke in Bazzoxan with Bert over him.
 - The two are staying together because they may have answers to each other's riddles.
 - **New lead:** Alyxian, the shackled human in the vision encountered after touching an orb in the Emerald Grotto, seemed familiar to Bert, but Bert did not know why.
+- **Session 5 recollection:** Vaeroth described several warforged and other drow wearing hawk symbols, fighting beasts or demons coming from Bazzoxan. They had cut down many enemies and seemed close to winning.
+- **Unexpected address:** A warforged slightly different in color from Bert called Vaeroth "Bert." The reason for that address is unexplained.
+- **Blackout:** Another warforged pointed past Bert; Bert turned around, and everything went dark.
+- **Open question:** Bert asked why Vaeroth can see its past. No explanation was recorded.
 - **Status:** The connection between Bert and Vaeroth remains unexplained. Any link to the figure in the vision is unconfirmed.
+
+#### Roadside Visitors and Varkesh the Hollow Hunter
+
+- **Open thread:** During Vaeroth's watch in Session 6, shadowy visitors approached the roadside camp. Speaking through **Message**, they said they "visit for Varkesh the hollow hunter."
+- Vaeroth replied, **"Varkesh is dead."** The rest of his response and the basis for that statement were not recorded.
+- The visitors conferred and withdrew. Varkesh's identity, fate, and connection to them remain unconfirmed.
+- Vaeroth then used **Speak with Animals** to get help from a snake. The snake found an unidentified humanoid, who blasted it, apparently killing it.
+- **Status:** Nothing else happened for the rest of the night, although Vaeroth suspected something remained nearby. The humanoid's connection to the visitors is unknown. No explicit quest or follow-up was agreed in the recorded notes.
 
 ## Completed Quests
 
@@ -55,4 +70,4 @@
 - **Progress:** Vilarus removed a spear from a shark's side, then cut a rope to free the challenge amulet from it. The party later followed Ayo's team up a secret passage to an orb and experienced a vision.
 - **Status:** Completed. The party returned the challenge amulet to the podium and received the monetary reward.
 
-Recorded in [Session 0](<./Session-Notes/Session 0.md>), [Session 1](<./Session-Notes/Session 1.md>), [Session 2](<./Session-Notes/Session 2.md>), [Session 3](<./Session-Notes/Session 3.md>), and [Session 4](<./Session-Notes/Session 4.md>).
+Recorded in [Session 0](<./Session-Notes/Session 0.md>), [Session 1](<./Session-Notes/Session 1.md>), [Session 2](<./Session-Notes/Session 2.md>), [Session 3](<./Session-Notes/Session 3.md>), [Session 4](<./Session-Notes/Session 4.md>), [Session 5](<./Session-Notes/Session 5.md>), and [Session 6](<./Session-Notes/Session 6.md>).
