@@ -127,7 +127,7 @@ Bert fell near Bazzoxan, where it was later excavated, long before the war ended
 - At some point, the soldiers realized that something catastrophic was about to happen. Bert vividly remembers someone shouting "Oh my god, retreat!" but cannot recall what it was seeing at the time.
 - During the retreat, Bert fell behind for reasons it cannot remember. Its last memory before blackness is a vague image of the squad retreating without it.
 
-Bert does not know what caused the catastrophe, whether it was injured or disabled before falling behind, or whether anyone chose to leave it. It knows only that it was left behind. These details are deliberately undecided and can be developed as the character is played.
+Bert does not know what caused the catastrophe, whether it was injured or disabled before falling behind, or whether anyone chose to leave it. It knows only that it was left behind. This is an **active plot point, not an abandoned part of the backstory**. The answers remain deliberately unresolved for discovery during play, including through the DM's planned memory shards.
 
 ### Dormancy
 
@@ -164,7 +164,7 @@ The Allegiance provided Bert with a replacement spellbook. It is a well-made but
 
 After restoring Bert, the Allegiance of Allsight sold its servitude to the **Aurora Watch**. This was part of its modern history, separate from its service in an as-yet unnamed army during the Calamity.
 
-The exact terms of the sale, Bert's duties for the Watch, and whether or how it was released to adventure remain open for the DM.
+The exact terms of the sale and most of Bert's duties for the Watch remain unrecorded. Salaria and Evan, low-ranking soldiers, sent it to Jigow to challenge Maryl Bronzefang to arm wrestling. During the festival, Gleb and Warren apparently took on Bert's 1,428 gp Watch debt, and Bert no longer needed to work for the Watch. The precise debt-transfer and release terms, including any remaining obligation to the brothers, are still unclear.
 
 The Allegiance is neutral and self-interested rather than villainous. Bert does not see its scholarly agenda as a worthy cause to enlist in.
 
@@ -172,9 +172,11 @@ Bert is glad to be in a squad environment again. The adventuring party gives it 
 
 ## Present Day
 
-Bert was reactivated approximately eighteen months before the campaign begins. Its restoration, the work that followed, and roughly one year of intermittent jobs with the current party all fall within that period.
+Bert was reactivated approximately eighteen months before the campaign begins.
 
-The party has already worked together several times and begins the campaign after a thirteen-day transport job from Asarius to Jigow. Any connection between Bert and the barbarian or ranger from before the party formed will be worked out in Session 0.
+In the played introduction, Vaeroth awoke in Bazzoxan with Bert over him after a vision involving Bert's army. The two traveled to Jigow together, seeking answers to their missing memories while Bert pursued its arm-wrestling "order." The party came together during the Festival of Merit.
+
+The original pre-campaign setup assumed roughly a year of intermittent jobs together and a thirteen-day transport job from Asarius to Jigow. How that setup fits the played introduction has not been reconciled with the DM; those earlier shared jobs should not be treated as confirmed history.
 
 Bert informally recognizes situational leadership within the party but does not require a commander. It offers occasional suggestions rather than orders. In combat it acts independently and tactically unless a companion demonstrates reliable tactical leadership.
 

@@ -44,12 +44,14 @@ Some of Bert's magical habits came from ordinary soldiers. For example, it was t
 
 Bert served during the Calamity. It remembers daily life with its old squad vividly, including the downtime, the jokes, and the slang, but its memories of the fighting are fragmented. It was disabled during its final battle and lay buried for centuries.
 
-Scholars from the Allegiance of Allsight excavated and restored Bert about eighteen months before the campaign. After restoring it, the Allegiance sold its servitude to the Aurora Watch. The terms of that service and how it led into Bert's current adventuring remain to be finalized with the DM. Bert is happy to tell stories about its old squad but says little about how its ancient service ended.
+Scholars from the Allegiance of Allsight excavated and restored Bert about eighteen months before the campaign. After restoring it, the Allegiance sold its servitude to the Aurora Watch. Salaria and Evan sent it to Jigow to challenge Maryl Bronzefang to arm wrestling. During the festival, Gleb and Warren apparently took on Bert's 1,428 gp Watch debt; Bert no longer needs to work for the Watch, though the precise release terms and any remaining obligations are unclear. Bert is happy to tell stories about its old squad but says little about how its ancient service ended.
 
-Any connection between Bert and another party member from before the group formed will be worked out in Session 0.
+Vaeroth met Bert in Bazzoxan after a vision involving Bert's army. They traveled to Jigow together, hoping to find answers to their missing memories. The reason for their connection remains unexplained.
 
 ## Existing Party History
 
-The campaign begins with the characters already established as an adventuring group. We have worked together several times over approximately the past year and have just completed a thirteen-day transport job from Asarius to Jigow.
+The played introduction brought Bert and Vaeroth to Jigow as a pair, while Gleb and Warren arrived separately. Vilarus joined during the Festival of Merit.
 
-Bert already treats the group as a squad-like unit. The details of how those relationships began are left for the players to develop together.
+Bert already treats the group as a squad-like unit. Other earlier connections remain for the players to develop together.
+
+The original setup assumed roughly a year of shared jobs and a thirteen-day transport job from Asarius to Jigow. Whether that shared history still applies alongside the played introduction needs confirmation with the DM.
