@@ -35,10 +35,17 @@
 - The party has been tasked with heading to **Bazzoxan** to speak with **Verin Thelyss**, the **taskhand**.
 - A possible race against Ayo's crew was mentioned, but no agreement or details were confirmed.
 
+#### Overnight Arrows and the Gloomstalker
+
+- The party rested overnight. Vilarus was woken by being shot with arrows.
+- The following morning, the party found a downed **gloomstalker** that appeared to have been felled by the same type of arrows.
+- The attacker was not identified, and the connection between the two incidents is unconfirmed.
+
 ### Wrap up Notes
 
 - The **Emerald Grotto final challenge is complete**: the amulet was returned to the podium, and the party received its money.
 - The party has found and identified the **Jewel of Three Prayers**.
 - Ushu's vision included a man asking to be found by "the ones from the grotto."
+- Vilarus was shot with arrows overnight; the party found a downed gloomstalker the following morning, apparently struck by the same type of arrows.
 - **Next objective:** Head to Bazzoxan and speak with Verin Thelyss.
 - **Unresolved:** Whether a race against Ayo's crew was agreed upon.
