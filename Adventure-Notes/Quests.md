@@ -15,9 +15,9 @@
 - In Session 4, the party identified the **Jewel of Three Prayers**, a **Vestige of Divergence** from the **Calamity**. Its recorded properties are invisibility, light, a **+1 bonus to the wearer's AC**, and **3 charges**; charge costs and recharge details are available in the Foundry item details.
 - **New vision:** Ushu (name as recorded; identity and spelling unconfirmed) saw an amulet rise from blood. Many hands reached for it, and a handsome, curly-haired man took it and said, "they must find me, the ones from the grotto." Whether this man was Alyxian is unconfirmed.
 - **Current objective:** The party has been tasked with heading to **Bazzoxan** to speak with **Verin Thelyss**, the **taskhand**. The meeting has not been recorded.
-- **Travel progress:** The party is on the route toward Bazzoxan. In Session 5, they traveled between a river recorded as "effelon" (spelling unconfirmed) and jagged mountains, and Vaeroth found a camp sheltered from the heat. In Session 6, they continued traveling after the demon fight and camped beside the road.
+- **Travel progress:** The party is on the route toward Bazzoxan. In Session 5, they traveled between a river recorded as "effelon" (spelling unconfirmed) and jagged mountains, and Vaeroth found a camp sheltered from the heat. In Session 6, they continued traveling after the demon fight and camped beside the road. In Session 7, they defeated three will-o'-wisps, traveled farther, and stopped for another rest.
 - **Demon encounter resolved:** The fight begun in Session 5 ended in victory in Session 6, with an Aurora Watch soldier landing the final blow. The party received **200 gp**, and a Watch soldier promised a favorable report to their leader, the taskhand of Bazzoxan.
-- **Latest stopping point:** The roadside camp after the nighttime incidents. No further incident was recorded for the rest of the night; arrival in Bazzoxan has not been recorded.
+- **Latest stopping point:** A shadow demon attacked during Gleb's watch at the later rest stop in Session 7, possibly targeting the ox. The encounter's outcome and whether the rest was completed were not recorded; arrival in Bazzoxan has not been recorded.
 - Session 4 mentions a possible race against Ayo's crew, but no agreement or details were confirmed.
 
 ### Side Quest Notes
@@ -45,7 +45,10 @@
 - Vaeroth replied, **"Varkesh is dead."** The rest of his response and the basis for that statement were not recorded.
 - The visitors conferred and withdrew. Varkesh's identity, fate, and connection to them remain unconfirmed.
 - Vaeroth then used **Speak with Animals** to get help from a snake. The snake found an unidentified humanoid, who blasted it, apparently killing it.
-- **Status:** Nothing else happened for the rest of the night, although Vaeroth suspected something remained nearby. The humanoid's connection to the visitors is unknown. No explicit quest or follow-up was agreed in the recorded notes.
+- The remainder of the Session 6 night passed without further incident, although Vaeroth suspected something remained nearby.
+- **Session 7 disclosure:** Vaeroth told the party that the visitors had asked about his mentor, whom the party apparently believed dead. The mentor was not explicitly named in these notes, so the identification as Varkesh remains unconfirmed.
+- **Warning:** Vaeroth warned the party about people who had been following them.
+- **Status:** The humanoid's connection to the visitors is unknown. No connection was established between them and the will-o'-wisps or shadow demon encountered in Session 7. No explicit quest or follow-up was agreed in the recorded notes.
 
 ## Completed Quests
 
@@ -70,4 +73,4 @@
 - **Progress:** Vilarus removed a spear from a shark's side, then cut a rope to free the challenge amulet from it. The party later followed Ayo's team up a secret passage to an orb and experienced a vision.
 - **Status:** Completed. The party returned the challenge amulet to the podium and received the monetary reward.
 
-Recorded in [Session 0](<./Session-Notes/Session 0.md>), [Session 1](<./Session-Notes/Session 1.md>), [Session 2](<./Session-Notes/Session 2.md>), [Session 3](<./Session-Notes/Session 3.md>), [Session 4](<./Session-Notes/Session 4.md>), [Session 5](<./Session-Notes/Session 5.md>), and [Session 6](<./Session-Notes/Session 6.md>).
+Recorded in [Session 0](<./Session-Notes/Session 0.md>), [Session 1](<./Session-Notes/Session 1.md>), [Session 2](<./Session-Notes/Session 2.md>), [Session 3](<./Session-Notes/Session 3.md>), [Session 4](<./Session-Notes/Session 4.md>), [Session 5](<./Session-Notes/Session 5.md>), [Session 6](<./Session-Notes/Session 6.md>), and [Session 7](<./Session-Notes/Session 7.md>).
